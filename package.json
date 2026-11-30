@@ -18,7 +18,7 @@
     "globals": "~17.14.0",
     "prettier": "~3.10.0",
     "typescript": "~5.9.0",
-    "typescript-eslint": "~8.72.0"
+    "typescript-eslint": "~8.73.0"
   },
   "packageManager": "pnpm@12.21.0"
 }
