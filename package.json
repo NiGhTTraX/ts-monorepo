@@ -13,7 +13,7 @@
     "@eslint/js": "~10.0.1",
     "doctoc": "~2.5.0",
     "eslint": "~10.17.0",
-    "eslint-config-prettier": "~10.1.8",
+    "eslint-config-prettier": "~10.2.0",
     "eslint-plugin-prettier": "~5.5.0",
     "globals": "~17.14.0",
     "prettier": "~3.10.0",
