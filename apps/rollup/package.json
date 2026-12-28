@@ -12,7 +12,7 @@
     "@nighttrax/foo": "workspace:*"
   },
   "devDependencies": {
-    "@rollup/plugin-typescript": "~12.3.0",
+    "@rollup/plugin-typescript": "~12.4.0",
     "@types/node": "~26.6.0",
     "rimraf": "~6.1.0",
     "rollup": "~4.68.0",
