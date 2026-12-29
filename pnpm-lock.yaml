@@ -191,8 +191,8 @@ importers:
         specifier: ~5.5.0
         version: 5.5.1(eslint-config-prettier@10.2.0(eslint@10.17.0(supports-color@8.1.1)))(eslint@10.17.0(supports-color@8.1.1))(prettier@3.10.1)
       globals:
-        specifier: ~17.14.0
-        version: 17.14.0
+        specifier: ~17.15.0
+        version: 17.15.1
       prettier:
         specifier: ~3.10.0
         version: 3.10.1
@@ -4080,8 +4080,8 @@ packages:
     engines: {node: '>=16 || 14 >=14.17'}
     deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   globrex@0.1.2:
@@ -9478,7 +9478,7 @@ snapshots:
       minipass: 4.2.8
       path-scurry: 1.11.1
 
-  globals@17.14.0: {}
+  globals@17.15.1: {}
 
   globrex@0.1.2: {}
 
