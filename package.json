@@ -20,5 +20,16 @@
     "typescript": "~5.9.0",
     "typescript-eslint": "~8.76.0"
   },
-  "packageManager": "pnpm@12.21.0"
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.21.0",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "^26",
+      "onFail": "download"
+    }
+  }
 }
