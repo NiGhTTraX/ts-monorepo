@@ -285,7 +285,7 @@ importers:
     devDependencies:
       '@nestjs/cli':
         specifier: ~12.0.0
-        version: 12.0.0(@types/node@26.6.5)(prettier@3.10.1)(sharp@0.35.6(@types/node@26.6.5))(ts-loader@9.6.0(sharp@0.35.6(@types/node@26.6.5))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.113.0))(tsconfig-paths-webpack-plugin@4.2.0)(webpack-cli@7.3.1)(webpack@5.113.0)
+        version: 12.0.0(@types/node@26.6.5)(prettier@3.10.1)(sharp@0.35.6(@types/node@26.6.5))(ts-loader@9.6.0(sharp@0.35.6(@types/node@26.6.5))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.114.5))(tsconfig-paths-webpack-plugin@4.2.0)(webpack-cli@7.3.1)(webpack@5.114.5)
       '@types/express':
         specifier: ~5.0.0
         version: 5.0.2
@@ -459,7 +459,7 @@ importers:
         version: 6.1.0
       ts-loader:
         specifier: ~9.6.0
-        version: 9.6.0(sharp@0.35.6(@types/node@24.13.2))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.113.0)
+        version: 9.6.0(sharp@0.35.6(@types/node@24.13.2))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.114.5)
       tsconfig-paths-webpack-plugin:
         specifier: ~4.2.0
         version: 4.2.0
@@ -467,11 +467,11 @@ importers:
         specifier: ~5.9.0
         version: 5.9.2
       webpack:
-        specifier: ~5.113.0
-        version: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
+        specifier: ~5.114.0
+        version: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
       webpack-cli:
         specifier: ~7.3.0
-        version: 7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@24.13.2))(webpack@5.113.0)
+        version: 7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@24.13.2))(webpack@5.114.5)
 
   packages/bar:
     dependencies:
@@ -5876,8 +5876,8 @@ packages:
     resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.113.0:
-    resolution: {integrity: sha512-q54iF0LNaAAdLEt3al9qMXC2zARvcx7LVKjHp+ExjCRkGx0M8TmawGHAXykXwofWzxhNzPTAh3kLVXvNg0El4A==}
+  webpack@5.114.5:
+    resolution: {integrity: sha512-F9lDJQ86MTByGPG4GBbv1h+beOVnSJ3JNNc34RJ8qviAzV9XHAqOa8UlsFIeZ/k6Og3cGDpmAa2YbHfCKUQe+w==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -7571,7 +7571,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.3
     optional: true
 
-  '@nestjs/cli@12.0.0(@types/node@26.6.5)(prettier@3.10.1)(sharp@0.35.6(@types/node@26.6.5))(ts-loader@9.6.0(sharp@0.35.6(@types/node@26.6.5))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.113.0))(tsconfig-paths-webpack-plugin@4.2.0)(webpack-cli@7.3.1)(webpack@5.113.0)':
+  '@nestjs/cli@12.0.0(@types/node@26.6.5)(prettier@3.10.1)(sharp@0.35.6(@types/node@26.6.5))(ts-loader@9.6.0(sharp@0.35.6(@types/node@26.6.5))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.114.5))(tsconfig-paths-webpack-plugin@4.2.0)(webpack-cli@7.3.1)(webpack@5.114.5)':
     dependencies:
       '@angular-devkit/core': 22.1.5(chokidar@5.0.0)
       '@angular-devkit/schematics': 22.1.5(chokidar@5.0.0)
@@ -7588,9 +7588,9 @@ snapshots:
       tsconfig-paths: 4.2.0
       typescript: 6.0.3
     optionalDependencies:
-      ts-loader: 9.6.0(sharp@0.35.6(@types/node@26.6.5))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.113.0)
+      ts-loader: 9.6.0(sharp@0.35.6(@types/node@26.6.5))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.114.5)
       tsconfig-paths-webpack-plugin: 4.2.0
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
     transitivePeerDependencies:
       - '@types/node'
       - prettier
@@ -10321,12 +10321,12 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.3(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.113.0):
+  minimizer-webpack-plugin@5.16.3(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.8(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.113.0)
+      schema-utils: 4.8.8(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.114.5)
       terser: 5.51.2
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
     optionalDependencies:
       esbuild: 0.27.3
       lightningcss: 1.33.0
@@ -10335,12 +10335,12 @@ snapshots:
     transitivePeerDependencies:
       - webpack-cli
 
-  minimizer-webpack-plugin@5.16.3(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.113.0):
+  minimizer-webpack-plugin@5.16.3(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.114.5):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.8(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.113.0)
+      schema-utils: 4.8.8(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.114.5)
       terser: 5.51.2
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
     optionalDependencies:
       esbuild: 0.27.3
       lightningcss: 1.33.0
@@ -10861,26 +10861,26 @@ snapshots:
 
   scheduler@0.28.0: {}
 
-  schema-utils@4.8.8(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.113.0):
+  schema-utils@4.8.8(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
     transitivePeerDependencies:
       - sharp
       - webpack-cli
 
-  schema-utils@4.8.8(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.113.0):
+  schema-utils@4.8.8(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.114.5):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
     transitivePeerDependencies:
       - sharp
       - webpack-cli
@@ -11212,7 +11212,7 @@ snapshots:
       esbuild: 0.27.3
       jest-util: 30.5.1
 
-  ts-loader@9.6.0(sharp@0.35.6(@types/node@24.13.2))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.113.0):
+  ts-loader@9.6.0(sharp@0.35.6(@types/node@24.13.2))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.114.5):
     dependencies:
       chalk: 4.1.2
       enhanced-resolve: 5.24.5
@@ -11220,12 +11220,12 @@ snapshots:
       semver: 7.8.5
       source-map: 0.7.6
       typescript: 5.9.2
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
     transitivePeerDependencies:
       - sharp
       - webpack-cli
 
-  ts-loader@9.6.0(sharp@0.35.6(@types/node@26.6.5))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.113.0):
+  ts-loader@9.6.0(sharp@0.35.6(@types/node@26.6.5))(typescript@5.9.2)(webpack-cli@7.3.1)(webpack@5.114.5):
     dependencies:
       chalk: 4.1.2
       enhanced-resolve: 5.24.5
@@ -11233,7 +11233,7 @@ snapshots:
       semver: 7.8.5
       source-map: 0.7.6
       typescript: 5.9.2
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
     transitivePeerDependencies:
       - sharp
       - webpack-cli
@@ -11487,28 +11487,28 @@ snapshots:
     dependencies:
       graceful-fs: 4.2.11
 
-  webpack-cli@7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@24.13.2))(webpack@5.113.0):
+  webpack-cli@7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@24.13.2))(webpack@5.114.5):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)
       webpack-merge: 6.0.1
     optionalDependencies:
       json5: 2.2.3
     transitivePeerDependencies:
       - sharp
 
-  webpack-cli@7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@26.6.5))(webpack@5.113.0):
+  webpack-cli@7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@26.6.5))(webpack@5.114.5):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
+      webpack: 5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)
       webpack-merge: 6.0.1
     optionalDependencies:
       json5: 2.2.3
@@ -11524,7 +11524,7 @@ snapshots:
 
   webpack-sources@3.8.1: {}
 
-  webpack@5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1):
+  webpack@5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -11537,13 +11537,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.3(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.113.0)
-      schema-utils: 4.8.8(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.113.0)
+      minimizer-webpack-plugin: 5.16.3(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(sharp@0.35.6(@types/node@24.13.2))(webpack-cli@7.3.1)(webpack@5.114.5)
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@24.13.2))(webpack@5.113.0)
+      webpack-cli: 7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@24.13.2))(webpack@5.114.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -11562,7 +11562,7 @@ snapshots:
       - svgo
       - uglify-js
 
-  webpack@5.113.0(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1):
+  webpack@5.114.5(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -11575,13 +11575,13 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.3(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.113.0)
-      schema-utils: 4.8.8(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.113.0)
+      minimizer-webpack-plugin: 5.16.3(esbuild@0.27.3)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.114.5)
+      schema-utils: 4.8.8(sharp@0.35.6(@types/node@26.6.5))(webpack-cli@7.3.1)(webpack@5.114.5)
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1
     optionalDependencies:
-      webpack-cli: 7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@26.6.5))(webpack@5.113.0)
+      webpack-cli: 7.3.1(json5@2.2.3)(sharp@0.35.6(@types/node@26.6.5))(webpack@5.114.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
